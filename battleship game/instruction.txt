@@ -1,0 +1,40 @@
+1. Go to page: https://www.sfml-dev.org/download/sfml/3.0.2/
+
+2. Download:
+    - WinLibs UCRT 14.2.0 (32bit)
+    - GCC 14.2.0 MinGW (DW2) (UCRT)
+
+3. Extract the files and move the directories to "This Pc > Windows (C:)" folder
+At this point you should have:
+    - SFML-3.0.2 file
+    - mingw32 file
+
+4. Go to mingw32\bin folder and copy the path, it should look something like this: C:\mingw32\bin
+
+5. Open "Edit enviroment variables for your account", just search for it
+Inside find the "Path" field, select and click 'Edit'
+Add the path that you copied earlier, and move this path at the top using "Move Up" button on the left
+Click ok -> ok to close the window.
+
+At this point you should have a g++ available, check by using cmd and command:
+    g++ --version
+
+--------------------------------------
+
+6. Create a folder for the project that you will use in future 
+
+7. Open folder using VSC 
+
+8. Use repository and pull the files to your project
+
+9. Use Ctrl+Shift+P and write: C/C++ Configuration (UI)
+    - for complier path use: "C:/mingw32/bin/g++.exe" found in a list
+    - for IntelliSense mode use "windows-gcc-x86"
+    - for include path paste addtionally C:/SFML-3.0.2/include
+
+10. In a project folder exactly where the main.cpp is, you need to paste .dll files from
+    C:/SFML-3.0.2/bin
+
+11. Do not delete tasks.json and c_cpp_properties.json files, they are essential
+
+12. Try to build project using Ctrl+Shift+B and in terminal run .\main
